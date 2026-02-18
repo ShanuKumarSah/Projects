@@ -74,8 +74,8 @@ An interactive **Power BI dashboard** is built to track key metrics and support 
 ## 📬 Contact
 
 **Shanu Kumar Sah**
-📧 Email: *(add email)*
-🔗 LinkedIn: *(add LinkedIn link)*
+📧 Email: *shanukumarsah11@gmail.com*
+🔗 LinkedIn: *https://www.linkedin.com/in/shanusah1907/*
 
 ---
 
